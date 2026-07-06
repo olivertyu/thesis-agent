@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+bertopic
+sentence-transformers
+wordcloud
+matplotlib
+spacy
+nltk
+numpy
+pandas
+scikit-learn
+hdbscan
+umap-learn
+Pillow

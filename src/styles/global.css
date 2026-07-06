@@ -1,0 +1,292 @@
+#root {
+    margin: 0 auto;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    color: #0D292F;
+}
+
+.fill-wh {
+    width: 100%;
+    height: 100%;
+}
+
+.fill-w {
+    width: 100%;
+}
+
+.fill-h {
+    height: 100%;
+}
+
+.flex-container {
+    display: flex;
+}
+
+.vertical {
+    flex-direction: column;
+}
+
+.horizontal {
+    flex-direction: row;
+}
+
+.center {
+    align-items: center;
+    justify-content: center;
+}
+
+.middle-vertical {
+    justify-content: center;
+}
+
+.middle-horizontal {
+    align-items: center;
+}
+
+.text-align-left {
+    text-align: left;
+}
+
+.gap-5 {
+    gap: 5px;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+.gap-30 {
+    gap: 30px;
+}
+
+.gap-50 {
+    gap: 50px;
+}
+
+.flex-1 {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+}
+
+.btn-large {
+    padding: 20px 30px;
+    font-size: 24px;
+}
+
+.btn-icon.padding-10 {
+    background-color: transparent;
+    padding: 10px;
+    border: none;
+}
+.btn-icon.padding-5 {
+    background-color: transparent;
+    padding: 10px;
+    border: none;
+}
+.btn-icon.close {
+    background-color: #F1FEFF;
+    border: none;
+    padding: 15px;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
+.btn-icon:hover {
+    border: none;
+    background-color: #D9EBED;
+}
+
+.material-symbols-outlined {
+    color: #0D292F;
+}
+
+.icon-24 {
+    font-size: 24px;
+}
+
+.icon-32 {
+    font-size: 32px;
+}
+
+.dropzone {
+    border-radius: 10px;
+    border: 2px dashed #B7D8DF;
+    padding: 50px;
+}
+
+.btn-hollow {
+    border: 1px solid #0D292F;
+    color: #0D292F;
+    background-color: transparent;
+}
+.btn-hollow:hover {
+    background: #B7D8DF;
+    border: 1px solid #0D292F;
+}
+
+.vertical-flex-end {
+    justify-content: flex-end;
+}
+
+.horizontal-flex-start {
+    align-items: flex-start;
+}
+
+.popup-overlay {
+    position: fixed;
+    padding: 50px;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background-color: rgb(27 34 35 / 0.8);
+}
+
+.popup {
+    background-color: #F1FEFF;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.scroll {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-gutter: stable;
+    padding-right: 13px;
+}
+
+.scroll::-webkit-scrollbar {
+    width: 8px; /* width of vertical scrollbar */
+}
+
+.scroll::-webkit-scrollbar-track {
+    background: transparent; /* track color */
+    border-radius: 8px;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    background-color: #B7D8DF; /* handle color */
+    border-radius: 8px;
+}
+
+.scroll::-webkit-scrollbar-thumb:hover {
+    background-color: #8bb7c4; /* hover effect */
+}
+
+.for-file-view {
+    width: 80%;
+    height: 100%;
+}
+
+button.disabled {
+    cursor: not-allowed;
+    background-color: #FAFFDF;
+    border-color: #EAFF7B;
+    color: #CDD892;
+}
+
+.tool-tip {
+    background-color: #AFD7DB !important;
+    border: 1px solid #6BA5AB !important;
+    color: #0D292F !important;
+    border-radius: 10px !important;   /* removes rounded corners */
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+.record-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.record-card {
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #B7D8DF;
+    cursor: pointer;
+    transition-duration: 0.3s;
+    background-color: #F8FFFF;
+    text-align: left;
+}
+
+.record-card:hover {
+    background-color: #D9EBED;
+}
+
+.company-card {
+    border-radius: 10px;
+    padding: 25px;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+.company-card:hover {
+    background-color: #D9EBED;
+    transition-duration: 0.3s;
+}
+.company-card.active {
+    background-color: #AFD7DB;
+    transition-duration: 0.3s;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+.nowrap {
+    white-space: nowrap;
+}
+
+.tool-chip {
+    padding: 8px 14px;
+    border-radius: 999px;
+    background-color: #D9EBED;
+    font-size: 14px;
+}
+
+.wordcloud-container {
+    border: 2px solid #B7D8DF;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #F8FFFF;
+}
+
+.wordcloud-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.file-list-leftpadding {
+    padding-left: 5px;
+}
+
+.verify-list-padding {
+    padding: 20px;
+}
+
+.results-sidebar {
+    width: 450px;
+}
+
+.results-main-container {
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    flex: 1 0 0;
+    align-self: stretch;
+    border-radius: 10px;
+    border: 1px solid #AFD7DB;
+    background: #FCFFFF;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
